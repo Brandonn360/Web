@@ -1,0 +1,30 @@
+body {
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+input, textarea, button {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+

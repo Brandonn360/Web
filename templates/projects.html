@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project List</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>My Python Projects</h1>
+    <ul>
+        {% for p in projects %}
+        <li>
+            <strong>{{ p[1] }}</strong><br>
+            {{ p[2] }}<br>
+            <a href="{{ p[3] }}" target="_blank">Github Repo</a>
+        </li>
+    <hr>
+    {% endfor %}
+    </ul>
+    <a href="/">Back to Home</a>
+</body>
+</html>
